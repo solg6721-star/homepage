@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="가게와 제품을 알리고 싶은 업체를 인플루언서와 블로거에게 이어주는 애프터글로우.">
+<title>협업 안내 · 애프터글로우</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap">
+<style>
+:root{--ink:#24183b;--paper:#faf7ff;--purple:#5124a4;--soft:#e9ddff;--muted:#55476b;--line:#dacee9;--lime:#e6ff78}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Noto Sans KR",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #8d5be6;outline-offset:4px}.wrap{width:min(1160px,calc(100% - 72px));margin-inline:auto}.top{height:79px;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{display:inline-flex;gap:8px;align-items:center;font-size:20px;font-weight:900;letter-spacing:-.07em;white-space:nowrap}.mark{display:grid;place-items:center;background:var(--lime);color:var(--ink);border-radius:11px;width:32px;height:32px;font:23px/1 sans-serif}.nav{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:700}.nav a:hover{color:var(--purple)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border:1px solid transparent;border-radius:999px;background:var(--purple);color:#fff;font-size:15px;font-weight:800}.btn:hover{background:#3a177d}.nav .btn:hover{color:#fff}.btn.light{background:transparent;border-color:#ad94d7;color:var(--purple)}.btn.light:hover{background:#eee2ff}.hero{display:grid;grid-template-columns:1fr .88fr;align-items:center;gap:clamp(24px,6vw,84px);padding:39px 0 64px}.hello{display:inline-block;background:var(--soft);color:#422279;padding:8px 14px;border-radius:999px;font-size:15px;font-weight:800;margin:0 0 17px}.hero h1{font-size:clamp(45px,6.1vw,83px);line-height:1.1;letter-spacing:-.095em;margin:0 0 22px;font-weight:900;word-break:keep-all}.hero h1 span{color:var(--purple)}.hero p:not(.hello){font-size:clamp(16px,1.7vw,20px);color:var(--muted);margin:0 0 26px;word-break:keep-all}.buttons{display:flex;flex-wrap:wrap;gap:10px}.portrait{position:relative;margin:0;background:#271544;border-radius:30px;overflow:hidden;isolation:isolate;aspect-ratio:1.07}.portrait img{width:100%;height:100%;display:block;object-fit:cover}.portrait figcaption{position:absolute;bottom:17px;left:17px;background:var(--lime);color:var(--ink);font-weight:900;padding:6px 13px;border-radius:999px;font-size:14px}.section{padding:64px 0}h2{margin:0 0 12px;font-size:clamp(32px,4.7vw,54px);line-height:1.17;letter-spacing:-.08em;font-weight:900;word-break:keep-all}.lead{margin:0;color:var(--muted);word-break:keep-all}.services{background:#eee5fc;border-block:1px solid #e4d6fa}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:25px}.service{border-radius:20px;padding:22px;background:var(--paper);border:1px solid var(--line)}.icon{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--lime);font-size:23px;font-family:sans-serif}.service:nth-child(2) .icon{background:#ffd4ed}.service:nth-child(3) .icon{background:#ded0ff}h3{font-size:22px;line-height:1.3;letter-spacing:-.06em;margin:13px 0 6px}.service p,.example p{color:var(--muted);margin:0;word-break:keep-all}.work-heading{display:flex;justify-content:space-between;align-items:end;gap:15px}.filters{display:flex;gap:7px;flex-wrap:wrap}.filters button{padding:7px 12px;color:var(--ink);background:transparent;border:1px solid #bda9dc;border-radius:999px;font-size:14px;font-weight:700}.filters button[aria-pressed=true]{background:var(--purple);border-color:var(--purple);color:#fff}.example h3{padding-inline:2px}.example p{padding-inline:2px}.paint{height:clamp(150px,20vw,247px);display:grid;place-items:center;border-radius:19px;font-size:clamp(32px,6vw,73px);letter-spacing:-.1em;font-weight:900;overflow:hidden}.orbit{color:#3a177c;background:repeating-radial-gradient(ellipse at 49% 50%,#ddd0ff 0 18px,#b79aff 20px 24px,#ddd0ff 27px 39px)}.volt{color:#491036;background:repeating-linear-gradient(130deg,#ffb0dc 0 31px,#ff9ccb 32px 48px)}.bloom{color:#24310b;background:repeating-radial-gradient(ellipse at 70% 90%,#e9ff9a 0 21px,#d7ef7e 23px 44px)}.contact{background:#281741;color:#fff}.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:45px}.contact .lead,.contact .status{color:#e3d6f5}.contact form{display:grid;gap:12px}.contact label{display:grid;gap:4px;font-size:15px;font-weight:700}.contact input,.contact textarea{width:100%;background:#fff;color:var(--ink);padding:10px 12px;border:1px solid #bda8da;border-radius:10px}.contact textarea{min-height:86px;resize:vertical}.contact button{justify-self:start;background:var(--lime);color:var(--ink)}.contact button:hover{background:#f1ffb0}.status{font-size:14px;margin:0}.foot{display:flex;align-items:center;justify-content:space-between;padding:21px 0;color:var(--muted);gap:14px}.foot a{font-size:14px;font-weight:700}[hidden]{display:none!important}
+@media(max-width:760px){.wrap{width:calc(100% - 36px)}.top{height:66px}.brand{font-size:18px}.nav{gap:12px}.nav a:not(.btn){display:none}.nav .btn{padding:8px 13px;font-size:14px}.hero{grid-template-columns:1fr;gap:25px;padding:27px 0 35px}.hero h1{font-size:clamp(43px,10vw,67px)}.portrait{aspect-ratio:1.18;border-radius:22px}.section{padding:43px 0}.cards{grid-template-columns:1fr;gap:13px}.paint{height:177px}.work-heading{align-items:start;flex-direction:column}.contact .wrap{grid-template-columns:1fr;gap:21px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}.two .btn{margin-top:17px}.hero h1{font-size:clamp(45px,5.5vw,77px)}.hero p:not(.hello){max-width:460px}.steps{margin-bottom:0;padding:0;list-style:none;counter-reset:step}.steps li{counter-increment:step;border-top:1px solid var(--line);padding:15px 4px 0}.steps li:before{content:counter(step);display:inline-grid;place-items:center;width:34px;height:34px;background:var(--soft);border-radius:50%;font-weight:900;color:var(--purple)}.steps p{margin:0;color:var(--muted)}.role-controls{display:flex;gap:8px;flex-wrap:wrap}.contact .role-controls button{background:transparent;border:1px solid #c4aee4;color:white;border-radius:999px;padding:7px 12px;font-size:14px}.contact .role-controls button[aria-pressed=true]{background:var(--lime);color:var(--ink);border-color:var(--lime)}.contact select{width:100%;background:#fff;color:var(--ink);padding:10px 12px;border:1px solid #bda8da;border-radius:10px;font:inherit}@media(max-width:760px){.two{grid-template-columns:1fr}.hero h1{font-size:clamp(40px,9.4vw,65px)}}
+</style>
+<link rel="stylesheet" href="/studio.css"></head>
+<body>
+<header class="top wrap"><a class="brand" href="/"><span class="mark" aria-hidden="true">✦</span>애프터글로우</a><nav class="nav" aria-label="주 메뉴"><a href="#services">어떤 연결이 있나요?</a><a href="#how">이용 방법</a><a href="#contact" class="btn">신청서 만들기</a></nav></header>
+<main>
+<section class="intro wrap"><div><p class="tag">AFTERGLOW CREATIVE</p><h1>우리에게 맞는 협업</h1><p>채널과 참여 방식을 살펴보고 신청서를 만들어 보세요.</p></div><img src="/spark.jpg" alt="애프터글로우 안내 친구 반짝이" width="116" height="116"></section>
+<section id="services" class="section services"><div class="wrap"><h2>어떤 연결이 필요한가요?</h2><div class="cards two"><article class="service"><span class="icon" aria-hidden="true">▶</span><h3>인플루언서 협업</h3><p>인스타그램이나 유튜브에서 활동하는 사람이 사진이나 영상으로 가게와 제품을 소개해요.</p><a class="btn light" href="#contact" data-preset="business" data-service="influencer">인플루언서 협업 준비하기</a></article><article class="service"><span class="icon" aria-hidden="true">✎</span><h3>블로그 체험단</h3><p>블로거가 가게를 방문하거나 제품을 써 보고, 사진과 글로 직접 경험한 이야기를 남겨요.</p><a class="btn light" href="#contact" data-preset="business" data-service="blog">블로그 체험단 준비하기</a></article></div></div></section>
+<section id="how" class="section wrap"><h2>이렇게 함께해요</h2><ol class="cards steps"><li><h3>원하는 일을 알려요</h3><p>업체는 알리고 싶은 가게나 제품을, 크리에이터는 활동하는 채널과 관심 분야를 적어요.</p></li><li><h3>함께할 사람을 찾아요</h3><p>소개할 내용과 채널이 잘 어울리는지 보고, 일정과 비용을 이야기해요.</p></li><li><h3>사진이나 글로 소개해요</h3><p>정한 일정에 맞춰 게시물을 올려요. 제품이나 비용을 받았다면 그 사실도 함께 알려요.</p></li></ol></section>
+<section id="contact" class="section contact"><div class="wrap"><div><h2>어떤 일을 하고 싶나요?</h2><p class="lead">아래에서 내 상황에 맞는 신청서를 만들어 보세요. 지금은 신청서를 내 기기에 저장할 수 있어요. 온라인 접수와 매칭은 준비 중이에요.</p></div><form><div class="role-controls" role="group" aria-label="신청 유형"><button type="button" data-role="business" aria-pressed="true">가게·제품을 알릴래요</button><button type="button" data-role="creator" aria-pressed="false">크리에이터로 참여할래요</button></div><label>어떤 연결을 원하나요?<select name="service" required><option value="">선택해 주세요</option><option value="influencer">인플루언서 협업</option><option value="blog">블로그 체험단</option><option value="both">둘 다 관심 있어요</option></select></label><label><span id="name-label">가게나 제품 이름</span><input name="name" required maxlength="120"></label><label><span id="url-label">가게나 제품 링크 (선택)</span><input name="url" type="url" placeholder="https://"></label><label><span id="details-label">알리고 싶은 내용</span><textarea name="details" required maxlength="3000" placeholder="예: 성수동에서 새로 문을 연 빵집을 알리고 싶어요."></textarea></label><button class="btn" type="submit">신청서 파일 저장하기</button><p class="status" role="status"></p></form></div></section>
+</main>
+<footer class="foot wrap"><span>애프터글로우</span><a href="#">맨 위로</a></footer>
+<script>
+const form = document.querySelector('form');
+const roleButtons = document.querySelectorAll('[data-role]');
+const service = form.elements.namedItem('service');
+const details = form.elements.namedItem('details');
+const copy = {
+  business: ['가게·제품 홍보', '가게나 제품 이름', '가게나 제품 링크 (선택)', '알리고 싶은 내용', '예: 성수동에서 새로 문을 연 빵집을 알리고 싶어요.'],
+  creator: ['크리에이터 참여', '활동 이름', '블로그나 SNS 링크 (선택)', '주로 소개하는 주제', '예: 서울의 카페를 방문해 블로그에 글을 써요.']
+};
+let role = 'business';
+function selectRole(nextRole) {
+  role = nextRole;
+  const [, name, url, detail, placeholder] = copy[role];
+  document.querySelector('#name-label').textContent = name;
+  document.querySelector('#url-label').textContent = url;
+  document.querySelector('#details-label').textContent = detail;
+  details.placeholder = placeholder;
+  for (const button of roleButtons) button.setAttribute('aria-pressed', String(button.dataset.role === role));
+  document.querySelector('[role=status]').textContent = '';
+}
+for (const button of roleButtons) button.addEventListener('click', () => selectRole(button.dataset.role));
+for (const link of document.querySelectorAll('[data-preset]')) {
+  link.addEventListener('click', () => {
+    selectRole(link.dataset.preset);
+    if (link.dataset.service) service.value = link.dataset.service;
+  });
+}
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const data = new FormData(form);
+  const [roleName, name, urlLabel, detail] = copy[role];
+  const selectedService = service.options[service.selectedIndex].text;
+  const lines = ['애프터글로우 연결 신청서', '', '신청 유형', roleName, '원하는 연결', selectedService, name, data.get('name'), urlLabel, data.get('url'), detail, data.get('details')];
+  const downloadUrl = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' }));
+  const link = document.createElement('a');
+  link.href = downloadUrl;
+  link.download = 'afterglow-신청서.txt';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(downloadUrl), 1000);
+  document.querySelector('[role=status]').textContent = '신청서 파일을 내려받기 시작했어요.';
+});
+if(new URLSearchParams(location.search).get('role')==='creator') selectRole('creator');
+</script>
+</body>
+</html>
