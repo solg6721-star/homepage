@@ -39,4 +39,16 @@
   .top { position: static; }
 }
 
-
+@media print {
+  @page campaign { size: A4 landscape; margin: 0; }
+  body.cover { page: campaign; margin: 0; }
+  .cover .stage { position: relative; display: block; width: 297mm; height: 209mm; overflow: hidden; padding: 0; color: white; }
+  .cover .stage .photo { position: absolute; inset: 0; z-index: 0; content: url(print-cover.jpg); width: 100%; height: 100%; object-fit: cover; }
+  .cover .stage .mast { position: absolute; z-index: 1; inset: 13mm 15mm auto; color: white; border-bottom: 1px solid #ffffff80; }
+  .cover .pitch { position: absolute; z-index: 1; left: 15mm; bottom: 23mm; margin: 0; }
+  .cover .pitch h1 { font-size: 48pt; line-height: 1.12; margin: 4mm 0; }
+  .cover .pitch em { color: #f0cfff; }
+  .cover .pitch nav a { background: #eed4fb; color: #281b30; border-color: #eed4fb; }
+  .cover .pitch nav a+a { color: white; background: #302437; }
+  .cover .stage small { position: absolute; right: 8mm; bottom: 5mm; color: white; }
+}
