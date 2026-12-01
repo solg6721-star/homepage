@@ -18,3 +18,25 @@
 @media(prefers-reduced-motion:no-preference){.stage .photo{animation:resolve 4s ease-out both}.pitch,.intro,.services .cards{animation:appear .6s ease-out both}.pitch nav a,.service{transition:transform .2s ease}.pitch nav a:hover,.service:focus-within{transform:translateY(-3px)}}
 @keyframes resolve{from{transform:scale(1.055)}to{transform:scale(1)}}
 @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+
+@media print {
+  @page { size: A4 portrait; margin: 14mm; }
+  *, *::before, *::after { animation: none !important; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body { background: white; color: #251c2b; }
+  .stage { display: flex; flex-direction: column; align-items: stretch; min-height: 0; padding: 0; background: white; color: #251c2b; overflow: visible; }
+  .stage::before { display: none; }
+  .stage .mast { position: static; order: -2; padding: 0 0 4mm; border: 0; color: #4d315b; }
+  .stage .photo { display: block; position: static; order: -1; z-index: auto; width: 100%; height: 106mm; object-fit: cover; }
+  .pitch { margin-top: 6mm; }
+  .pitch h1 { font-size: 36pt; margin: 3mm 0; }
+  .pitch h1 em { color: #67476f; }
+  .pitch nav { display: flex; margin-top: 5mm; }
+  .pitch nav a, .pitch nav a+a { border: 1pt solid #67476f; color: #251c2b; background: white; padding: 2mm 5mm; }
+  .stage small { position: static; margin-top: 4mm; color: #625864; }
+  .wrap { width: 100%; }
+  .section, .intro { padding-block: 5mm; }
+  .service, .steps li, label { break-inside: avoid; }
+  .top { position: static; }
+}
+
+
